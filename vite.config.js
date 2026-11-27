@@ -11,7 +11,10 @@ export default defineConfig({
         blog: 'blog.html',
         terms: 'terms.html',
         privacy: 'privacy.html',
-        caseStudy: 'case-study.html'
+        caseStudy: 'case-study.html',
+        missbalaCaseStudy: 'missbalas-beauty-hair.html',
+        aquecenterCaseStudy: 'aquecenter.html',
+        perimetroFinalCaseStudy: 'perimetro-final.html'
       }
     }
   },
